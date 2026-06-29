@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="442.0" prefWidth="600.0" stylesheets="@../estilos/estilo.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="poiupv.FXMLPreguntasController">
+   <children>
+      <VBox id="cajaBorde" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="410.0" prefWidth="539.0" StackPane.alignment="CENTER">
+         <StackPane.margin>
+            <Insets bottom="20.0" left="30.0" right="30.0" top="20.0" />
+         </StackPane.margin>
+         <children>
+            <GridPane prefHeight="389.0" prefWidth="498.0">
+              <columnConstraints>
+                <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="10.0" prefWidth="100.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints maxHeight="1.7976931348623157E308" minHeight="10.0" prefHeight="150.0" valignment="TOP" />
+                  <RowConstraints vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Label fx:id="enunciadoPregunta" alignment="TOP_LEFT" text="ENUNCIADO PREGUNTA" textAlignment="JUSTIFY" wrapText="true" GridPane.halignment="LEFT" GridPane.valignment="CENTER">
+                     <padding>
+                        <Insets left="5.0" right="5.0" />
+                     </padding>
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Separator GridPane.rowIndex="1" />
+                  <RadioButton fx:id="respuesta1" focusTraversable="false" mnemonicParsing="false" text="Respuesta 1" GridPane.rowIndex="2">
+                     <GridPane.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </GridPane.margin>
+                     <toggleGroup>
+                        <ToggleGroup fx:id="respuestas" />
+                     </toggleGroup>
+                  </RadioButton>
+                  <RadioButton fx:id="respuesta2" focusTraversable="false" mnemonicParsing="false" text="Respuesta 2" toggleGroup="$respuestas" GridPane.rowIndex="3">
+                     <GridPane.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </GridPane.margin>
+                  </RadioButton>
+                  <RadioButton fx:id="respuesta3" focusTraversable="false" mnemonicParsing="false" text="Respuesta 3" toggleGroup="$respuestas" GridPane.rowIndex="4">
+                     <GridPane.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </GridPane.margin>
+                  </RadioButton>
+                  <RadioButton fx:id="respuesta4" focusTraversable="false" mnemonicParsing="false" text="Respuesta 4" toggleGroup="$respuestas" GridPane.rowIndex="5">
+                     <GridPane.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </GridPane.margin>
+                  </RadioButton>
+                  <HBox nodeOrientation="RIGHT_TO_LEFT" GridPane.halignment="RIGHT" GridPane.rowIndex="6">
+                     <children>
+                        <Button fx:id="bSalir" mnemonicParsing="false" onAction="#salir" styleClass="buttonNormal" text="Salir">
+                           <HBox.margin>
+                              <Insets left="5.0" right="10.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button fx:id="bComprobar" mnemonicParsing="false" onAction="#comprobarPregunta" styleClass="buttonNormal" text="Comprobar">
+                           <HBox.margin>
+                              <Insets right="10.0" />
+                           </HBox.margin></Button>
+                        <Button fx:id="bBorrarSeleccion" mnemonicParsing="false" onAction="#borrarSeleccion" styleClass="buttonNormal" text="Borrar selección" />
+                     </children>
+                     <GridPane.margin>
+                        <Insets bottom="10.0" top="10.0" />
+                     </GridPane.margin>
+                  </HBox>
+               </children>
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </VBox.margin>
+            </GridPane>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

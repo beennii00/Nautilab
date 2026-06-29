@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane id="fondo" minHeight="-Infinity" minWidth="-Infinity" prefHeight="536.0" prefWidth="689.0" stylesheets="@../estilos/estilo.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="poiupv.FXMLResultadosController">
+   <children>
+      <VBox id="cajaBorde" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="518.0" prefWidth="629.0" StackPane.alignment="CENTER">
+         <StackPane.margin>
+            <Insets bottom="20.0" left="30.0" right="30.0" top="20.0" />
+         </StackPane.margin>
+         <children>
+            <HBox prefHeight="275.0" prefWidth="587.0">
+               <children>
+                  <VBox prefHeight="275.0" prefWidth="298.0">
+                     <children>
+                        <Label fx:id="textoSesiones" text="Sesiones del usuario">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="10.0" left="5.0" top="20.0" />
+                           </VBox.margin>
+                        </Label>
+                        <ListView fx:id="listView" focusTraversable="false" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="250.0">
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </ListView>
+                     </children>
+                     <HBox.margin>
+                        <Insets left="30.0" right="30.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox maxWidth="-Infinity" prefHeight="160.0" prefWidth="588.0">
+                     <children>
+                        <Label text="Filtrar datos desde una fecha:">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="10.0" />
+                           </VBox.margin>
+                        </Label>
+                        <DatePicker fx:id="datePicker" focusTraversable="false" maxWidth="1.7976931348623157E308" />
+                        <HBox alignment="BOTTOM_RIGHT" spacing="10.0">
+                           <children>
+                              <Button fx:id="bFiltrar" focusTraversable="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#filtrar" prefHeight="26.0" prefWidth="78.0" styleClass="buttonNormal" text="Filtrar" />
+                              <Button fx:id="bQuitar" focusTraversable="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#quitarFiltro" prefHeight="26.0" prefWidth="100.0" styleClass="buttonNormal" text="Quitar filtro" />
+                           </children>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                        </HBox>
+                     </children>
+                     <HBox.margin>
+                        <Insets left="30.0" right="30.0" top="55.0" />
+                     </HBox.margin>
+                  </VBox>
+               </children>
+               <VBox.margin>
+                  <Insets bottom="30.0" left="20.0" right="20.0" top="30.0" />
+               </VBox.margin>
+            </HBox>
+            <HBox alignment="BOTTOM_RIGHT" prefWidth="200.0" spacing="20.0">
+               <VBox.margin>
+                  <Insets left="50.0" right="50.0" />
+               </VBox.margin>
+               <children>
+                  <Button maxHeight="-Infinity" maxWidth="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#salir" prefHeight="26.0" prefWidth="78.0" styleClass="buttonNormal" text="Salir" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

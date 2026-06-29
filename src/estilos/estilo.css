@@ -1,0 +1,82 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 29 may 2025, 9:27:19
+    Author     : Usuario
+*/
+
+#fondo {
+    -fx-background-color:  linear-gradient(from 0% 0% to 0% 100%, #b0d6f5, #f0f0f0);
+}
+
+#cajaBorde {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-effect:  dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 4);
+}
+
+#botonRegistro {
+    -fx-background-color: transparent;
+    -fx-border-color: #3366ff;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-text-fill: #3366ff;
+    -fx-cursor: hand;
+}
+
+#botonHerramientas {
+    -fx-background-color: #7b4d21;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+#botonHerramientas:hover {
+    -fx-background-color: #633c1a;
+}
+
+#botonHerramientas:selected {
+    -fx-background-color: #b4865c;
+    -fx-opacity: 0.75;
+}
+
+#cuadroDeTexto {
+    -fx-background-radius: 10;
+}
+
+#colorBeige {
+    -fx-background-color: #f5f5dc;
+}
+
+#vBoxMapa{
+    -fx-background-color: #f0f0f0;
+}
+
+#fondoMapa {
+    -fx-background-color: white;
+}
+
+#titulo {
+    -fx-font-size: 30;
+}
+
+#botonMenu {
+    -fx-background-color: #b0c6ff;
+    -fx-background-radius: 3;
+}
+
+.buttonNormal {
+    -fx-background-color: #2f63ff;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.ToolBar {
+    -fx-background-color: #b77537;
+}

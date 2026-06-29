@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox id="vBoxMapa" prefHeight="556.0" prefWidth="853.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="poiupv.FXMLDocumentController">
+   <children>
+      <HBox id="colorBeige" alignment="CENTER_RIGHT">
+         <children>
+            <Label fx:id="menuUsuario" text="Nombre usuario">
+               <HBox.margin>
+                  <Insets right="15.0" />
+               </HBox.margin></Label>
+            <ImageView fx:id="fotoPerfil" fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+               <HBox.margin>
+                  <Insets bottom="5.0" right="25.0" top="5.0" />
+               </HBox.margin>
+            </ImageView>
+         </children>
+      </HBox>
+      <Separator />
+      <HBox alignment="CENTER_RIGHT" fillHeight="false" spacing="5.0" VBox.vgrow="NEVER">
+         <children>
+            <MenuBar id="botonMenu">
+              <menus>
+                <Menu mnemonicParsing="false" text="Ayuda">
+                  <items>
+                    <MenuItem mnemonicParsing="false" onAction="#about" text="Acerca de" />
+                  </items>
+                </Menu>
+              </menus>
+            </MenuBar>
+            <Region HBox.hgrow="ALWAYS" />
+            <Label text="Zoom" />
+            <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#zoomOut" styleClass="buttonNormal" stylesheets="@../resources/estilos_1.css" text="-" />
+            <Slider fx:id="zoom_slider" HBox.hgrow="SOMETIMES" />
+            <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#zoomIn" styleClass="buttonNormal" stylesheets="@../resources/estilos_1.css" text="+" />
+         </children>
+         <VBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </VBox.margin>
+      </HBox>
+      <Separator />
+      <GridPane>
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="507.0" minWidth="10.0" prefWidth="471.0" />
+          <ColumnConstraints halignment="RIGHT" hgrow="ALWAYS" minWidth="10.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <HBox alignment="CENTER_LEFT" prefHeight="47.0" prefWidth="480.0" spacing="6.0">
+               <children>
+                                  <Button id="botonHerramientas" fx:id="marcarBoton" alignment="CENTER" mnemonicParsing="false" onAction="#marcarPunto" stylesheets="@../resources/estilos_1.css" textFill="#6a92ff">
+                                       <graphic>
+                                          <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true" styleClass="button">
+                                             <image>
+                                                <Image url="@../resources/40028.png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                                    </Button>
+                                    <Button id="botonHerramientas" fx:id="trazarLineaBoton" mnemonicParsing="false" onAction="#activarModoLinea" stylesheets="@../resources/estilos_1.css">
+                                       <graphic>
+                                          <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../resources/764613.png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                                    </Button>
+                                    <Button id="botonHerramientas" fx:id="trazarArcoBoton" mnemonicParsing="false" onAction="#trazarArco" stylesheets="@../resources/estilos_1.css">
+                                       <graphic>
+                                          <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../resources/1df0e526306dcd11069c2ac1fcbc7c85-herramienta-de-arco.png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                                    </Button>
+                                    <Button id="botonHerramientas" fx:id="escribirBoton" mnemonicParsing="false" onAction="#escribirTexto" stylesheets="@../resources/estilos_1.css">
+                                       <graphic>
+                                          <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../resources/bokstaever-aa-brev-alfabetet.png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                                    </Button>
+                                    <Button id="botonHerramientas" fx:id="borrarMarcaBoton" disable="true" mnemonicParsing="false" onAction="#borrarMarcaSeleccionada" stylesheets="@../resources/estilos_1.css">
+                                       <graphic>
+                                          <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../resources/1906791.png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                                    </Button>
+                                    <Button id="botonHerramientas" fx:id="borrarTodoBoton" mnemonicParsing="false" onAction="#borrarTodo" stylesheets="@../resources/estilos_1.css">
+                                       <graphic>
+                                          <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../resources/79492.png" />
+                                             </image>
+                                          </ImageView>
+                                       </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                                    </Button>
+                  <Button id="botonHerramientas" fx:id="compasBoton" mnemonicParsing="false" onAction="#activarModoCompas" stylesheets="@../resources/estilos_1.css">
+                     <graphic>
+                        <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../resources/645823.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button id="botonHerramientas" fx:id="latLongBoton" mnemonicParsing="false" onAction="#activarModoLatLong" stylesheets="@../resources/estilos_1.css">
+                     <graphic>
+                        <ImageView fitHeight="32.0" fitWidth="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../resources/147171.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                  </Button>
+                                    <ColorPicker fx:id="color_Picker" prefHeight="25.0" prefWidth="44.0">
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                  </ColorPicker>
+               </children>
+               <GridPane.margin>
+                  <Insets />
+               </GridPane.margin>
+            </HBox>
+            <HBox alignment="CENTER_RIGHT" spacing="6.0" GridPane.columnIndex="1">
+               <children>
+                  <ComboBox fx:id="grosorComboBox" prefHeight="35.0" prefWidth="95.0" promptText="Grosor" />
+                  <ComboBox fx:id="tamañoTextoComboBox" prefHeight="35.0" prefWidth="70.0" promptText="14" />
+               </children>
+            </HBox>
+         </children>
+         <VBox.margin>
+            <Insets bottom="10.0" left="6.0" right="10.0" top="10.0" />
+         </VBox.margin>
+      </GridPane>
+      <SplitPane fx:id="splitPane" VBox.vgrow="ALWAYS">
+         <items>
+            <ScrollPane fx:id="map_scrollpane" hbarPolicy="ALWAYS" onMouseMoved="#showPosition" onMousePressed="#addPoi" pannable="true" prefHeight="398.0" prefWidth="358.0" vbarPolicy="ALWAYS">
+               <content>
+                  <Pane id="fondoMapa" fx:id="mapaPane" onMouseClicked="#onMapaClicked">
+                     <children>
+                        <ImageView layoutX="-6.0" layoutY="60.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../resources/carta_nautica.jpg" />
+                           </image>
+                        </ImageView>
+                        <MenuButton fx:id="map_pin" mnemonicParsing="false" prefHeight="60.0" prefWidth="48.0" visible="false">
+                           <items>
+                              <MenuItem fx:id="pin_info" mnemonicParsing="false" text="Action 1" />
+                           </items>
+                           <styleClass>
+                              <String fx:value="menu-button" />
+                              <String fx:value="map-pin" />
+                           </styleClass>
+                        </MenuButton>
+                        <Label fx:id="coordTooltip" style="-fx-background-color: white; -fx-border-color: black; -fx-padding: 3; -fx-font-size: 10;" visible="false" />
+                     </children>
+                  </Pane>
+               </content>
+            </ScrollPane>
+         </items>
+      </SplitPane>
+      <GridPane id="colorBeige">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <HBox id="colorBeige" alignment="CENTER_RIGHT" GridPane.columnIndex="1">
+               <children>
+                  <Label fx:id="mousePosition" minHeight="-Infinity" minWidth="-Infinity" text="SceneX:     SceneY:     " wrapText="true" HBox.hgrow="ALWAYS" />
+               </children>
+            </HBox>
+         </children>
+      </GridPane>
+   </children>
+   <stylesheets>
+      <URL value="@../estilos/estilo.css" />
+      <URL value="@../resources/estilos.css" />
+      <URL value="@../resources/protractor.css" />
+   </stylesheets>
+</VBox>

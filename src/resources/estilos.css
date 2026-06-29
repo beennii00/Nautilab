@@ -1,0 +1,223 @@
+/*
+ * Copyright (c) 2014, Oracle and/or its affiliates.
+ * All rights reserved. Use is subject to license terms.
+ *
+ * This file is available and licensed under the following license:
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ *
+ *  - Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ *  - Redistributions in binary form must reproduce the above copyright
+ *    notice, this list of conditions and the following disclaimer in
+ *    the documentation and/or other materials provided with the distribution.
+ *  - Neither the name of Oracle Corporation nor the names of its
+ *    contributors may be used to endorse or promote products derived
+ *    from this software without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ * A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ * OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ * LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ * DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ * THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+
+/*******************************************************************************
+ *                                                                             *
+ * Embedded Styling                                                            *
+ *                                                                             *
+ ******************************************************************************/
+
+
+
+/*******************************************************************************
+ *                                                                             *
+ * High Contrast Theme                                                         *
+ *                                                                             *
+ ******************************************************************************/
+
+.contrast {
+    -app-color-hi: #5bf900;
+    -app-color-lo: black;
+    -app-hover: #666666;
+    -fx-background-color: -app-color-lo;
+}
+
+/*-------------------------- map pin ------------------------- */
+
+.map-pin {
+    -fx-shape: "M13.558,0C6.07,0,0,6.07,0,13.558s13.558,22.346,13.558,22.346s13.558-14.858,13.558-22.346S21.045,0,13.558,0z
+M13.558,20.762c-4.084,0-7.395-3.311-7.395-7.395s3.311-7.395,7.395-7.395c4.084,0,7.396,3.311,7.396,7.395
+S17.642,20.762,13.558,20.762z";    
+    -fx-background-color: black, white;
+    -fx-background-insets: 0, 2;
+    -fx-effect: dropshadow( two-pass-box, rgba(0, 0, 0, 0.5), 10, 0.0, 0, 10 );
+    -fx-pref-width: 48;
+    -fx-pref-height: 60;
+}
+.map-pin .arrow-button .arrow {
+    -fx-padding: 0;
+}
+.boton-activo {
+    -fx-background-color: #cce5ff; /* azul clarito como 'pressed' */
+    -fx-border-color: #3399ff;
+    -fx-border-width: 2;
+}
+/* Raíz VBox */
+#vBoxMapa {
+    -fx-background-color: white;
+    -fx-font-family: "Segoe UI", "Helvetica", sans-serif;
+    -fx-text-fill: black;
+}
+
+/* HBox y GridPane con id colorBeige: fondo muy suave beige claro */
+#colorBeige {
+    -fx-background-color: #f5f1ea;
+}
+
+/* Labels generales */
+.label {
+    -fx-text-fill: #222222;
+    -fx-font-size: 14px;
+}
+
+/* Label mousePosition específico */
+#mousePosition {
+    -fx-text-fill: #555555;
+    -fx-font-size: 12px;
+}
+
+/* Botones ToolBar y generales */
+.button:not(.transportador), #botonHerramientas {
+    -fx-background-color: transparent;
+    -fx-border-color: #3399ff;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-text-fill: #3399ff;
+    -fx-padding: 6 10;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.button:not(.transportador):hover, #botonHerramientas:hover {
+    -fx-background-color: #e6f0ff;
+}
+
+.button:not(.transportador):pressed, .boton-activo, #botonHerramientas:pressed {
+    -fx-background-color: #cce5ff;
+    -fx-border-color: #3399ff;
+    -fx-border-width: 2;
+    -fx-text-fill: black;
+}
+
+/* MenuBar */
+#botonMenu {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Menu y MenuItem */
+.menu-bar .menu, .menu-bar .menu-item {
+    -fx-text-fill: #3399ff;
+    -fx-font-size: 13px;
+}
+
+/* Slider */
+.slider {
+    -fx-background-color: transparent;
+}
+
+/* ScrollPane */
+.scroll-pane {
+    -fx-background: white;
+    -fx-border-color: #ddd;
+}
+
+/* Pane fondoMapa */
+#fondoMapa {
+    -fx-background-color: white;
+}
+
+
+/* Tooltip coordTooltip */
+#coordTooltip {
+    -fx-background-color: white;
+    -fx-border-color: black;
+    -fx-padding: 3;
+    -fx-font-size: 10px;
+}
+
+/* ComboBoxes */
+.combo-box {
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4 6;
+}
+
+/* ColorPicker */
+.color-picker {
+    -fx-background-radius: 4;
+}
+
+/* Separadores */
+.separator {
+    -fx-background-color: #ddd;
+}
+
+/* ToolBar */
+.tool-bar {
+    -fx-background-color: #f5f1ea;
+    -fx-border-color: transparent;
+}
+
+/* Region used as spacer */
+.region {
+    -fx-background-color: transparent;
+}
+
+/* ScrollBar thumb */
+.scroll-bar .thumb {
+    -fx-background-color: #cccccc;
+    -fx-background-radius: 4;
+}
+.color-picker {
+    -fx-background-color: transparent;
+    -fx-border-color: #3399ff;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4 6;
+    -fx-cursor: hand;
+}
+
+/* Cambiar el color de la flecha desplegable para que destaque */
+.color-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.color-picker .arrow {
+    -fx-background-color: #3399ff;
+    -fx-shape: "M0 0 L4 4 L8 0 Z"; /* flecha hacia abajo */
+    -fx-padding: 3 6 3 6;
+}
+
+/* Efecto hover */
+.color-picker:hover {
+    -fx-background-color: #e6f0ff;
+}
+
+/* Efecto al hacer click */
+.color-picker:pressed {
+    -fx-background-color: #cce5ff;
+    -fx-border-color: #3399ff;
+    -fx-border-width: 2;
+}
